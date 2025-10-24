@@ -1,0 +1,21 @@
+# Ignore dataset folders
+data/
+masks/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore virtual environments
+.venv/
+env/
+
+# Ignore model weights and logs
+models/
+*.pth
+*.pt
+
+# Ignore OS and IDE files
+.DS_Store
+.vscode/
+.idea/

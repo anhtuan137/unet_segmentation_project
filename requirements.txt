@@ -1,0 +1,26 @@
+# Core Python libraries
+numpy==1.26.4
+pandas==2.2.2
+matplotlib==3.9.2
+tqdm==4.66.5
+
+# Deep learning (PyTorch)
+torch==2.3.1
+torchvision==0.18.1
+torchaudio==2.3.1
+
+# Image processing
+opencv-python==4.10.0.84
+scikit-image==0.24.0
+Pillow==10.4.0
+
+# Utilities
+scikit-learn==1.5.1
+albumentations==1.4.7
+pyyaml==6.0.2
+
+# For YOLOv12 comparison (Ultralytics package)
+ultralytics==8.3.12
+
+# Optional (for plotting and data handling)
+seaborn==0.13.2
